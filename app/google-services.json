@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850369110393",
+    "project_id": "movieshiba-fc163",
+    "storage_bucket": "movieshiba-fc163.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850369110393:android:1efe537340400dbf530fa8",
+        "android_client_info": {
+          "package_name": "com.example.moviesapp_hiba_part2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ0mHEevNG57RHB4tCKUWJ_E7eD20vTtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

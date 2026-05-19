@@ -1,0 +1,3 @@
+[submodule "moviesapp-backend"]
+	path = moviesapp-backend
+	url = https://github.com/hibatachfine123/moviesapp-backend.git
